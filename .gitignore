@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+
+# OS
+.DS_Store
+
+# Audio / temp
+temp/
+*.wav
+*.mp3
+
+# IDE
+.vscode/
+
+# Models
+*.bin
+*.pt
+
+# Logs
+*.log
